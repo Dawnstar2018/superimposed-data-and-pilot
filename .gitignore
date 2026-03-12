@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 日志文件
+log/
+*.log
+
+# 模型文件
+*.pth
+*.pt
+*.h5
+
+# 文档（如果你不想上传 Word 文档）
+*.docx
+*.pdf
+
+# 其他临时文件
+.DS_Store
